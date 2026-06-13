@@ -18,6 +18,10 @@ const contributors = [
     github: "https://github.com/MohamedDanis",
   },
   {
+    name: "Riya Palod",
+    github: "https://github.com/bibliophilecoder",
+  },
+  {
     name: "Jash Lodhavia",
     github: "https://github.com/jashlodhavia",
   },
